@@ -1,0 +1,13 @@
+# Baseline multilingual LM run.
+
+tokenizer: tokenizers/shared_spm
+train_data: data/tokenized/train
+valid_data: data/tokenized/valid
+output_dir: outputs/baseline
+
+loss_type: per_token
+normalization_anchor: token_count
+alpha: 1.0
+
+block_size: 1024
+seed: 42

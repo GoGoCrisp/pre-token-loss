@@ -1,0 +1,13 @@
+# Fertility-aware multilingual LM run.
+
+tokenizer: tokenizers/shared_spm
+train_data: data/tokenized/train
+valid_data: data/tokenized/valid
+output_dir: outputs/fertility_normalized
+
+loss_type: fertility_normalized
+normalization_anchor: character_count
+alpha: 0.0
+
+block_size: 1024
+seed: 42
